@@ -1,0 +1,213 @@
+
+/* ==================================================
+   LEADS2ELEVATE CRM
+   WHITELABEL CUSTOMIZATION
+================================================== */
+
+/* 1. POPPINS FONT */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* 2. PLATFORM TYPOGRAPHY */
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+button,
+input,
+select,
+textarea {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* 3. SIDEBAR BRANDING - UNCHANGED */
+#sidebar-v2 {
+    background-color: #371C4B !important;
+    background-image: none !important;
+    font-family: 'Poppins', sans-serif !important;
+}
+
+
+/* ==================================================
+   LOGIN PAGE CUSTOMIZATION
+   SCOPED TO LOGIN PAGE ONLY
+   PURPLE + CHAMPAGNE GOLD
+================================================== */
+
+/* 1. LOGIN TYPOGRAPHY */
+:is(.hl_login, .login-page),
+:is(.hl_login, .login-page) :is(
+    button,
+    input,
+    select,
+    textarea,
+    label,
+    a
+) {
+    font-family: 'Poppins', sans-serif !important;
+}
+
+/* 2. LOGIN BACKGROUND ONLY */
+html:has(.hl_login, .login-page),
+body:has(.hl_login, .login-page),
+#app:has(.hl_login, .login-page),
+.hl_login,
+.login-page {
+    min-height: 100% !important;
+    background-color: #371C4B !important;
+    background-image:
+        radial-gradient(
+            ellipse at 15% 20%,
+            rgba(198, 161, 91, 0.20) 0%,
+            transparent 38%
+        ),
+        radial-gradient(
+            ellipse at 85% 85%,
+            rgba(103, 65, 125, 0.48) 0%,
+            transparent 42%
+        ),
+        linear-gradient(
+            135deg,
+            #21132D 0%,
+            #371C4B 48%,
+            #4D2D61 100%
+        ) !important;
+    background-repeat: no-repeat !important;
+    background-size: cover !important;
+    background-attachment: fixed !important;
+}
+
+/* 3. LOGIN HEADER ONLY */
+:is(.hl_login, .login-page) header,
+.hl_login--header {
+    background: #FFFFFF !important;
+}
+
+/* 4. LOGIN LOGO ONLY */
+:is(.hl_login, .login-page) header img,
+.hl_login--header img,
+.login__logo img {
+    width: 120px !important;
+    max-width: 120px !important;
+    height: auto !important;
+    max-height: 60px !important;
+    object-fit: contain !important;
+}
+
+/* 5. LOGIN CARD */
+:is(.hl_login, .login-page) :is(
+    .login__card,
+    .login__container,
+    .login__form
+) {
+    background-color: #FFFEFC !important;
+    border-radius: 14px !important;
+}
+
+/* 6. LOGIN HEADING */
+:is(.hl_login, .login-page) :is(
+    .login__title,
+    .login__heading
+) {
+    color: #371C4B !important;
+    font-family: 'Poppins', sans-serif !important;
+    font-weight: 600 !important;
+}
+
+/* 7. LOGIN SIGN IN BUTTON ONLY */
+:is(.hl_login, .login-page) :is(
+    button[type="submit"],
+    .login__button
+) {
+    background: #371C4B !important;
+    background-image: linear-gradient(
+        135deg,
+        #57356A 0%,
+        #371C4B 55%,
+        #291936 100%
+    ) !important;
+
+    color: #FFFFFF !important;
+    border: 1px solid #C6A15B !important;
+    border-radius: 9px !important;
+
+    font-family: 'Poppins', sans-serif !important;
+    font-size: 15px !important;
+    font-weight: 600 !important;
+    letter-spacing: 0.4px !important;
+
+    min-height: 50px !important;
+    box-shadow: 0 6px 18px rgba(55, 28, 75, 0.25) !important;
+    transition: all 0.25s ease !important;
+}
+
+/* 8. LOGIN BUTTON HOVER */
+:is(.hl_login, .login-page) :is(
+    button[type="submit"],
+    .login__button
+):hover {
+    background: #4D2D61 !important;
+    background-image: linear-gradient(
+        135deg,
+        #725483 0%,
+        #4D2D61 100%
+    ) !important;
+
+    color: #FFFFFF !important;
+    border-color: #D8B875 !important;
+    transform: translateY(-1px);
+}
+
+/* 9. LOGIN LINKS */
+:is(.hl_login, .login-page) :is(
+    .login__form a,
+    .login__forgot-password,
+    .login__terms a
+) {
+    color: #A9823F !important;
+    font-family: 'Poppins', sans-serif !important;
+    font-weight: 500 !important;
+}
+
+:is(.hl_login, .login-page) :is(
+    .login__form a,
+    .login__forgot-password,
+    .login__terms a
+):hover {
+    color: #57356A !important;
+}
+
+/* 10. LOGIN INPUT FIELDS */
+:is(.hl_login, .login-page) .login__form input {
+    font-family: 'Poppins', sans-serif !important;
+    border-radius: 8px !important;
+}
+
+:is(.hl_login, .login-page) .login__form input:focus {
+    border-color: #C6A15B !important;
+    box-shadow: 0 0 0 2px rgba(198, 161, 91, 0.15) !important;
+    outline: none !important;
+}
+
+/* 11. LOGIN MOBILE RESPONSIVENESS */
+@media (max-width: 768px) {
+
+    :is(.hl_login, .login-page) header img,
+    .hl_login--header img,
+    .login__logo img {
+        width: 100px !important;
+        max-width: 100px !important;
+        max-height: 50px !important;
+    }
+
+    html:has(.hl_login, .login-page),
+    body:has(.hl_login, .login-page),
+    #app:has(.hl_login, .login-page),
+    .hl_login,
+    .login-page {
+        background-attachment: scroll !important;
+    }
+}
+
+/* ==================================================
+   END - LEADS2ELEVATE CRM
+================================================== */
